@@ -1,8 +1,8 @@
 
 student_name =input("Enter student name:"  )
-backend_mark= float(input("Enter backend mark:"  ))
-frontend_mark= float(input("Enter frontend mark:"  ))
-design_mark = float(input("Enter design mark:"  ))
+backend_mark= int(input("Enter backend mark:"  ))
+frontend_mark= int(input("Enter frontend mark:"  ))
+design_mark = int(input("Enter design mark:"  ))
 
 def calculate_average(backend_mark, frontend_mark, design_mark):
     calculate = (backend_mark + frontend_mark + design_mark)/3
@@ -34,7 +34,7 @@ def create_report(student_name, backend_mark, frontend_mark, design_mark, calcul
         "Backend Mark": backend_mark,
         "Frontend Mark":frontend_mark,
         "Design Mark": design_mark,
-        "Average": round((calculate_average(backend_mark, frontend_mark, design_mark)),2),
+        "Average":int(calculate_average(backend_mark, frontend_mark, design_mark)),
         "Final Grade": get_grade(calculate_average)
     }
     return report
